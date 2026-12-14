@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfolio d'Abderrahmane Benghabrid, étudiant en programmation informatique au Collège La Cité.">
+    <title>Abderrahmane Benghabrid — Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body class="dark-theme">
+    <a class="skip-link" href="#contenu">Passer au contenu</a>
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="Accueil — Abderrahmane Benghabrid"><img src="assets/ab-logo-white.png" alt="Logo AB"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav id="navigation" class="site-nav" aria-label="Navigation principale">
+        <a href="#a-propos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Passer au mode clair" title="Passer au mode clair" aria-pressed="true">☀</button>
+      </nav>
+    </header>
+
+    <main id="contenu">
+      <section class="hero section-wrap" id="accueil" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio · Programmation informatique</p>
+          <h1 id="hero-title">Abderrahmane<br><span>Benghabrid</span></h1>
+          <p class="hero-lead">Étudiant en programmation informatique, je développe mes compétences en Web, bases de données et applications.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#projets">Découvrir mes projets <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#a-propos">Mon parcours</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <figure class="hero-photo">
+            <img src="assets/abderrahmane-benghabrid.jpeg" alt="Portrait d’Abderrahmane Benghabrid en chandail bordeaux." decoding="async">
+          </figure>
+          <aside class="hero-note" aria-label="Parcours actuel">
+            <span class="note-mark" aria-hidden="true">✳</span>
+            <p>Programmation informatique</p>
+            <span class="note-rule"></span>
+            <p>Développement Web et SQL</p>
+            <span class="note-rule"></span>
+            <p>Collège La Cité · Étape 2</p>
+          </aside>
+        </div>
+        <span class="hero-index" aria-hidden="true">WEB · SQL · APP</span>
+      </section>
+
+      <section class="section-wrap about-section" id="a-propos" aria-labelledby="about-title">
+        <div class="section-heading"><p class="eyebrow">01 — Parcours</p><h2 id="about-title">À propos</h2></div>
+        <div class="about-copy">
+          <p class="large-copy">Étudiant en programmation informatique au Collège La Cité, je développe mes compétences en technologies de l’information.</p>
+          <p>Je suis actuellement à l’étape 2 de ma formation. J’étudie la programmation Web, JavaScript, les bases de données SQL et le développement d’applications.</p>
+          <p>Je consolide mes connaissances à travers des laboratoires et des travaux de cours en programmation, bases de données, Android et assurance qualité logicielle.</p>
+        </div>
+      </section>
+
+      <section class="skills-section" id="competences" aria-labelledby="skills-title">
+        <div class="section-wrap">
+          <div class="section-heading"><p class="eyebrow">02 — Savoir-faire</p><h2 id="skills-title">Compétences</h2></div>
+          <p class="section-intro">Des bases Web et données développées dans mon parcours en programmation informatique.</p>
+          <ul class="skill-list">
+            <li><a class="skill-button" href="#projets" data-filter="Laboratoires Web">HTML</a></li>
+            <li><a class="skill-button" href="#projets" data-filter="Laboratoires Web">CSS</a></li>
+            <li><a class="skill-button" href="#projets" data-filter="Laboratoires Web">JavaScript</a></li>
+            <li><a class="skill-button" href="#projets" data-filter="SQL">SQL</a></li>
+            <li><a class="skill-button" href="#projets" data-filter="Laboratoires Web">Développement Web client</a></li>
+            <li><a class="skill-button" href="#projets" data-filter="SQL">Bases de données relationnelles</a></li>
+            <li><a class="skill-button" href="#projets" data-filter="Android">Kotlin</a></li>
+            <li><a class="skill-button" href="#projets" data-filter="Android">Android Studio</a></li>
+            <li><a class="skill-button" href="#projets" data-filter="Tous">C#</a></li>
+            <li><a class="skill-button" href="#projets" data-filter="Qualité logicielle">Assurance qualité logicielle</a></li>
+          </ul>
+          <p class="draft-note">Ces compétences reflètent les technologies et notions explorées dans mes travaux. Je continue de les approfondir au fil de ma formation.</p>
+        </div>
+      </section>
+
+      <section class="section-wrap projects-section" id="projets" aria-labelledby="projects-title">
+        <div class="section-heading"><p class="eyebrow">03 — Réalisations</p><h2 id="projects-title">Projets</h2></div>
+        <p class="section-intro">Travaux de programmation Web, d’applications Android, de bases de données et de qualité logicielle.</p>
+        <div class="project-filters" role="group" aria-label="Filtrer les projets">
+          <button class="filter-button is-active" type="button" data-filter="Tous" aria-pressed="true">Tous</button>
+          <button class="filter-button" type="button" data-filter="Laboratoires Web" aria-pressed="false">Laboratoires Web</button>
+          <button class="filter-button" type="button" data-filter="SQL" aria-pressed="false">SQL</button>
+          <button class="filter-button" type="button" data-filter="Android" aria-pressed="false">Android</button>
+          <button class="filter-button" type="button" data-filter="Qualité logicielle" aria-pressed="false">Qualité logicielle</button>
+        </div>
+        <div class="project-grid" id="project-list" aria-live="polite"></div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-wrap contact-grid">
+          <div>
+            <p class="eyebrow">04 — Échangeons</p>
+            <h2 id="contact-title">Un projet en tête ?</h2>
+            <p>Écris-moi pour parler de programmation, de projets ou d’occasions professionnelles.</p>
+            <p class="contact-email"><a href="mailto:benghabridabderrahmane@gmail.com">benghabridabderrahmane@gmail.com</a></p>
+          </div>
+          <form id="contact-form" class="contact-form" novalidate>
+            <label for="name">Nom</label>
+            <input id="name" name="name" autocomplete="name" required>
+            <label for="email">Courriel</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <button class="button button-light" type="submit">Envoyer le message <span aria-hidden="true">↗</span></button>
+            <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#accueil" aria-label="Retour à l’accueil"><img class="logo-dark" src="assets/ab-logo-dark.png" alt="Logo AB"><img class="logo-white" src="assets/ab-logo-white.png" alt=""></a>
+      <p>© 2026 Abderrahmane Benghabrid</p>
+      <p>Conçu avec HTML, CSS et JavaScript</p>
+    </footer>
+    <a id="back-to-top" class="back-to-top" href="#accueil" aria-label="Retour en haut" title="Retour en haut">↑</a>
+  </body>
+</html>
