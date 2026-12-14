@@ -21,7 +21,7 @@ HTML, CSS et JavaScript natifs avec des polices système.
 
 ## Publication
 
-- Dépôt GitHub : à ajouter
-- Site GitHub Pages : à ajouter
+- Dépôt GitHub : github.com/abdoubeng49-cmd/Benghabrid-Abderrahmane-portfolio
+- Site GitHub Pages : https://abdoubeng49-cmd.github.io/Benghabrid-Abderrahmane-portfolio
 
 
